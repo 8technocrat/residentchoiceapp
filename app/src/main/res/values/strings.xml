@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">resiapp</string>
+        <string name="h1">vilas</string>
+        <string name="h2">regenta</string>
+        <string name="h3">residents</string>
+        <string name="h4">luxury</string>
+        <string name="h5">sukoon</string>
+        <string name="h6">travelerspace</string>
+        <string name="h7">restrospace</string>
+
+</resources>
